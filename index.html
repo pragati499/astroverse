@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Astroverse | Astrology Insights</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    
+    <div class="container">
+        <h1>Astrology Insights</h1>
+        <form id="astroform">
+            <label for="name">First Name:</label>
+            <br><br>
+            <input type="text" id="name" name="name" required>
+            <br><br>
+            <label for="surname">Surname: </label>
+            <br><br>
+            <input type="text" id="surname" name="surname" required>
+            <br><br>
+            <label for="day">DOB (Date):</label>
+            <br><br>
+            <input type="number" id="day" name="day" required>
+            <br><br>
+            <label for="month">Month: </label>
+            <br><br>
+            <input type="number" id="month" name="month" required>
+            <br><br>
+            <label for="year">Year:</label>
+            <br><br>
+            <input type="number" id="year" name="year" required>
+            <br><br>
+            <button>Get Insights</button>
+        </form>
+        <div class="result" id="result"></div>
+    </div>
+
+</body>
+<script src="./first.js"></script>
+</html>
